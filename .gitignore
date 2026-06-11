@@ -1,0 +1,9 @@
+# python
+
+# Airflow
+logs/
+airflow/logs/
+airflow.cfg
+
+# Environment variables
+.env
